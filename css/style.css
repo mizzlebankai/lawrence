@@ -308,6 +308,8 @@ body[data-theme="dark"] .theme-switch .theme-icon {
   width: 80px;
   height: 68px;
   overflow: hidden;
+  background: #fff;
+  border-radius: 50%;
 }
 
 .site-header .brand-crest img,
@@ -715,6 +717,10 @@ body[data-theme="dark"] .theme-switch .theme-icon {
 
 .mobile-brand {
   font-size: 1.15rem;
+}
+
+.mobile-menu .brand-name {
+  color: var(--white);
 }
 
 .mobile-actions {
@@ -2485,8 +2491,11 @@ body[data-theme="dark"] .section.bg-white .btn-lawrence-outline-dark {
 .footer-brand img {
   width: 4.25rem;
   height: 4.25rem;
+  padding: .25rem;
   object-fit: contain;
   flex: 0 0 auto;
+  background: #fff;
+  border-radius: 50%;
 }
 
 .footer-brand .brand-name {
